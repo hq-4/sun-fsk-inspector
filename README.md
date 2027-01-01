@@ -70,4 +70,8 @@ Background terminology: IEEE 802.15.4-2020 (MAC frames and information
 elements), the [IANA link-type registry](https://www.iana.org/assignments/pcap/pcap.xhtml)
 and the [PCAPNG format](https://datatracker.ietf.org/doc/draft-ietf-opsawg-pcapng/).
 These references do not establish the two layout definitions. No third-party
-manuals or capture extracts are included. See LICENSE for review status.
+manuals or capture extracts are included.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
