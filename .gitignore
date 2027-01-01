@@ -1,0 +1,17 @@
+# Deny new files unless explicitly reviewed.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/src/
+/src/*
+!/src/sun_fsk/
+/src/sun_fsk/*
+!/src/sun_fsk/__init__.py
+!/src/sun_fsk/__main__.py
+!/src/sun_fsk/reader.py
+!/tests/
+/tests/*
+!/tests/test_profiles.py
+!/tests/test_files.py

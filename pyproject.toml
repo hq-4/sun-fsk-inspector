@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sun-fsk-inspector"
+version = "0.1.0"
+description = "Offline structural checks for two narrow MAC frame layouts"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+sun-fsk = "sun_fsk.__main__:main"
+
+[tool.hatch.build]
+ignore-vcs = true
+reproducible = true
+
+[tool.hatch.build.targets.wheel]
+sources = ["src"]
+only-include = ["src/sun_fsk/__init__.py", "src/sun_fsk/__main__.py", "src/sun_fsk/reader.py"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src/sun_fsk/__init__.py", "src/sun_fsk/__main__.py", "src/sun_fsk/reader.py", "tests/test_profiles.py", "tests/test_files.py", "pyproject.toml", "README.md", "LICENSE"]
